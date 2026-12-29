@@ -20,8 +20,9 @@ the books can be rebuilt as they stood on any past day.
 
 Each forecast comes with a range that should hold 8 times out of 10. The model's own ranges held only 67% to 75% of the time. Widened by how far earlier ranges missed, they hold 82% to 84%.
 
-**A trap in this data.** `deposit_type` and `country` are popular inputs for predicting cancellations here. The paper describes both as worked out from what happened to the booking, or corrected at check-in.
-A model that uses them looks very good and could not run on the day it is needed. Neither is used here.
+**What was really known that day?** The [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC6297060/) says the values of a booking are those of the day before arrival, not of the day it was made. `deposit_type` is worked out from
+payments up to arrival or cancellation, so a model that uses it early looks better than it could be. I do not use it. My model does use the rate and the sales channel, which may have changed after booking.
+Without them the error 28 days ahead is 5.3% instead of 5.2%, so the result does not depend on them. The length of stay could also have changed, and that I cannot check.
 
 ## 2. What does a higher rate do?
 
