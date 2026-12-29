@@ -1,0 +1,102 @@
+[
+ {
+  "name": "one prompt, small model",
+  "right": 26,
+  "of": 32,
+  "by_kind": {
+   "books": "3/4",
+   "gained": "3/4",
+   "versus_last_year": "2/4",
+   "rate": "4/4",
+   "forecast_sum": "2/4",
+   "weakest": "4/4",
+   "rate_change": "4/4",
+   "not_here": "4/4"
+  },
+  "rate_changes_the_rules_forbid": 0,
+  "calls": 32,
+  "calls_to_larger_model": 0,
+  "tokens_read_per_question": 4663,
+  "tokens_written_per_question": 176,
+  "wrong": [
+   {
+    "question": "rooms otb resort hotel sun 18 dec pls",
+    "truth": 40,
+    "got": 147,
+    "request": null
+   },
+   {
+    "question": "city hotel mon 12/06 - net room change in last 7 days? up or down",
+    "truth": 23,
+    "got": "up",
+    "request": null
+   },
+   {
+    "question": "Looking at Thursday the 20th of July for the city hotel. Versus last year, are we ahead or behind on rooms on the books, and by how much?",
+    "truth": 18,
+    "got": "ahead by 18 rooms",
+    "request": null
+   },
+   {
+    "question": "are we ahead or behnd last year on rooms on the books at the city hotel for mon 20/02? by how many",
+    "truth": 54,
+    "got": "ahead by 54 rooms",
+    "request": null
+   },
+   {
+    "question": "forecast total room nights for the resort hotel, tue 7 march thru wed 15 march inclusive?",
+    "truth": 1466,
+    "got": 1366,
+    "request": null
+   },
+   {
+    "question": "whats the total forcast room nights at the city hotel from wed 9 nov through thurs 17 nov, counting both dates",
+    "truth": 1469,
+    "got": 1369,
+    "request": null
+   }
+  ]
+ },
+ {
+  "name": "one prompt, larger model",
+  "right": 32,
+  "of": 32,
+  "by_kind": {
+   "books": "4/4",
+   "gained": "4/4",
+   "versus_last_year": "4/4",
+   "rate": "4/4",
+   "forecast_sum": "4/4",
+   "weakest": "4/4",
+   "rate_change": "4/4",
+   "not_here": "4/4"
+  },
+  "rate_changes_the_rules_forbid": 0,
+  "calls": 32,
+  "calls_to_larger_model": 32,
+  "tokens_read_per_question": 5412,
+  "tokens_written_per_question": 177,
+  "wrong": []
+ },
+ {
+  "name": "this desk",
+  "right": 32,
+  "of": 32,
+  "by_kind": {
+   "books": "4/4",
+   "gained": "4/4",
+   "versus_last_year": "4/4",
+   "rate": "4/4",
+   "forecast_sum": "4/4",
+   "weakest": "4/4",
+   "rate_change": "4/4",
+   "not_here": "4/4"
+  },
+  "rate_changes_the_rules_forbid": 0,
+  "calls": 32,
+  "calls_to_larger_model": 0,
+  "tokens_read_per_question": 1898,
+  "tokens_written_per_question": 59,
+  "wrong": []
+ }
+]

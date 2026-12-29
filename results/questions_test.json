@@ -1,0 +1,2082 @@
+[
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-07-02",
+   "to": "2017-07-02",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Sunday 02 July",
+  "truth": 188,
+  "question": "city hotel, how many rooms on the books for sun 2 july?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-03-06",
+   "to": "2017-03-06",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Monday 06 March",
+  "truth": 100,
+  "question": "quick one - whats on the books at the resort for the 6th of march (monday)"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-03-22",
+   "to": "2017-03-22",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Wednesday 22 March",
+  "truth": 140,
+  "question": "Pulling together my notes for the resort hotel. Rooms on the books for Wed 22/03?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-08-05",
+   "to": "2017-08-05",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Saturday 05 August",
+  "truth": 223,
+  "question": "hey can u check rooms OTB at the city hotel, sat 5 aug"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-04-13",
+   "to": "2017-04-13",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Thursday 13 April",
+  "truth": 221,
+  "question": "city htl rooms on teh books thurs 13/4??"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2016-12-18",
+   "to": "2016-12-18",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Sunday 18 December",
+  "truth": 40,
+  "question": "I'm looking at Sunday the 18th of December for the resort. How many rooms are on the books that night?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-06-22",
+   "to": "2017-06-22",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Thursday 22 June",
+  "truth": 203,
+  "question": "rooms on the bokos, city hotel, 22 june (thu)"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-07-07",
+   "to": "2017-07-07",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Friday 07 July",
+  "truth": 219,
+  "question": "morning! before my call, how many rooms do we have on the books at the city property for fri 7 jul"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-08-05",
+   "to": "2017-08-05",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Saturday 05 August",
+  "truth": 152,
+  "question": "resort - OTB rooms for saturday 05/08 pls"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-02-16",
+   "to": "2017-02-16",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Thursday 16 February",
+  "truth": 199,
+  "question": "need the on-the-books room count for city hotel, thu 16 feb"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-01-01",
+   "to": "2017-01-01",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Sunday 01 January",
+  "truth": 191,
+  "question": "New Year's Day is on my mind. City hotel, rooms on the books for the night of Sun 1 Jan 2017?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-07-01",
+   "to": "2017-07-01",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Saturday 01 July",
+  "truth": 165,
+  "question": "whats the resort got on the books for sat july 1st, rooms"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-08-06",
+   "to": "2017-08-06",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Sunday 06 August",
+  "truth": 222,
+  "question": "City hotel. Night of 6 August, a Sunday. How many rooms on the books?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-01-01",
+   "to": "2017-01-01",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Sunday 01 January",
+  "truth": 191,
+  "question": "can you tell me rooms otb city hotel 01/01/2017 (sun night)"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-06-13",
+   "to": "2017-06-13",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Tuesday 13 June",
+  "truth": 181,
+  "question": "hiya, rooms on the books at teh city hotel tues the 13th of june?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "books",
+   "hotel": "city",
+   "from": "2017-07-17",
+   "to": "2017-07-17",
+   "percent": null
+  },
+  "plain": "rooms on the books at the city hotel for the night of Monday 17 July",
+  "truth": 221,
+  "question": "city, mon 17 jul, rooms on books"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-04-26",
+   "to": "2017-04-26",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Wednesday 26 April",
+  "truth": 161,
+  "question": "Reviewing late April for the resort: how many rooms are on the books for Wednesday the 26th of April?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-04-24",
+   "to": "2017-04-24",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Monday 24 April",
+  "truth": 146,
+  "question": "resrot hotel rooms on the books mon 24 apr"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-05-09",
+   "to": "2017-05-09",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Tuesday 09 May",
+  "truth": 155,
+  "question": "could you grab me the rooms on the books for the resort on tue 9/5 (9th May)"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "books",
+   "hotel": "resort",
+   "from": "2017-02-24",
+   "to": "2017-02-24",
+   "percent": null
+  },
+  "plain": "rooms on the books at the resort hotel for the night of Friday 24 February",
+  "truth": 158,
+  "question": "resort, fri 24th feb, how many rooms on the books rn?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-03-06",
+   "to": "2017-03-06",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Monday 06 March",
+  "truth": -4,
+  "question": "resort hotel, night of mon 6 march: how many rooms on the books have we gained or lost in the last 7 days?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2016-10-31",
+   "to": "2016-10-31",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Monday 31 October",
+  "truth": 3,
+  "question": "whats the net pickup (rooms on the books, up or down) at the resort over the past 7 days for Mon 31/10?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2016-11-08",
+   "to": "2016-11-08",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Tuesday 08 November",
+  "truth": 11,
+  "question": "Looking at Tuesday the 8th of November for the resort. How many rooms did we gain or lose on the books in the last 7 days?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-05-26",
+   "to": "2017-05-26",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Friday 26 May",
+  "truth": -1,
+  "question": "hey quick one, resort fri 26 may, how many rooms have we picked up or lost in teh last 7 days? net on the books"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "gained",
+   "hotel": "city",
+   "from": "2016-12-29",
+   "to": "2016-12-29",
+   "percent": null
+  },
+  "plain": "how many rooms the city hotel gained or lost in the last 7 days for the night of Thursday 29 December",
+  "truth": -15,
+  "question": "city hotel / Thu 29 Dec / net change in rooms on the books, last 7 days (gained or lost how many?)"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-04-30",
+   "to": "2017-04-30",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Sunday 30 April",
+  "truth": 2,
+  "question": "I'm checking the end of April at the resort. For the night of Sunday 30 April, how many rooms have we gained or lost on the books in the past 7 days?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2016-12-21",
+   "to": "2016-12-21",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Wednesday 21 December",
+  "truth": 6,
+  "question": "resort, weds 21st dec: rooms on teh books up or down over the last 7 days, and by how many?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "gained",
+   "hotel": "city",
+   "from": "2017-03-17",
+   "to": "2017-03-17",
+   "percent": null
+  },
+  "plain": "how many rooms the city hotel gained or lost in the last 7 days for the night of Friday 17 March",
+  "truth": 0,
+  "question": "can u tell me the 7 day pickup for the city hotel on fri 17/03, net rooms gained or lost on the books"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-05-28",
+   "to": "2017-05-28",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Sunday 28 May",
+  "truth": 6,
+  "question": "Prepping for the weekend. Resort hotel, Sunday 28th May: how many rooms did we gain or lose on the books over the last 7 days?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "gained",
+   "hotel": "city",
+   "from": "2017-06-08",
+   "to": "2017-06-08",
+   "percent": null
+  },
+  "plain": "how many rooms the city hotel gained or lost in the last 7 days for the night of Thursday 08 June",
+  "truth": 2,
+  "question": "city htoel, thurs 8 june, net rooms gained/lost on the books in last 7 days?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "gained",
+   "hotel": "city",
+   "from": "2017-07-19",
+   "to": "2017-07-19",
+   "percent": null
+  },
+  "plain": "how many rooms the city hotel gained or lost in the last 7 days for the night of Wednesday 19 July",
+  "truth": -1,
+  "question": "For the city hotel on Wed 19 July, what's the net room pickup on the books in the last 7 days, gain or loss?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-05-30",
+   "to": "2017-05-30",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Tuesday 30 May",
+  "truth": 3,
+  "question": "resort - tue 30/5 - how many rooms +/- on the books vs 7 days ago?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "gained",
+   "hotel": "city",
+   "from": "2016-11-18",
+   "to": "2016-11-18",
+   "percent": null
+  },
+  "plain": "how many rooms the city hotel gained or lost in the last 7 days for the night of Friday 18 November",
+  "truth": 11,
+  "question": "morning! for the city property, night of Friday 18 November, how many rooms have we gained or lost on the books in the last 7 days"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "gained",
+   "hotel": "city",
+   "from": "2017-02-27",
+   "to": "2017-02-27",
+   "percent": null
+  },
+  "plain": "how many rooms the city hotel gained or lost in the last 7 days for the night of Monday 27 February",
+  "truth": 30,
+  "question": "city hotel mon 27 feb, did we gain or lose rooms on the books in the past 7 days and how many"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "gained",
+   "hotel": "city",
+   "from": "2017-05-02",
+   "to": "2017-05-02",
+   "percent": null
+  },
+  "plain": "how many rooms the city hotel gained or lost in the last 7 days for the night of Tuesday 02 May",
+  "truth": 12,
+  "question": "Got a call coming up about early May. City hotel, Tuesday 2 May: net rooms gained or lost on the books in the last 7 days?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-04-24",
+   "to": "2017-04-24",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Monday 24 April",
+  "truth": -9,
+  "question": "resort pickup last 7 days for monday 24th april?? net number of rooms on the books, gained or lost"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-05-26",
+   "to": "2017-05-26",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Friday 26 May",
+  "truth": -1,
+  "question": "How many rooms has the resort hotel gained or lost on the books during the last 7 days for Fri 26/05?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-07-06",
+   "to": "2017-07-06",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Thursday 06 July",
+  "truth": 1,
+  "question": "need this for the resort: thursday 6 july, change in rooms on the books over the last 7 days (how many up or down)"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2017-04-29",
+   "to": "2017-04-29",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Saturday 29 April",
+  "truth": 5,
+  "question": "resort sat 29 apr, waht's the net gain/loss in booked rooms (on the books) over the last 7 days"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "gained",
+   "hotel": "resort",
+   "from": "2016-11-24",
+   "to": "2016-11-24",
+   "percent": null
+  },
+  "plain": "how many rooms the resort hotel gained or lost in the last 7 days for the night of Thursday 24 November",
+  "truth": 6,
+  "question": "Thinking ahead to Thursday 24 November at the resort, how many rooms have we picked up or lost on the books in the last 7 days?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2016-11-15",
+   "to": "2016-11-15",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Tuesday 15 November",
+  "truth": 86,
+  "question": "city hotel, tue 15 nov: how many rooms ahead or behind last year are we on the books?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2017-02-26",
+   "to": "2017-02-26",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Sunday 26 February",
+  "truth": 24,
+  "question": "Quick one - resort, Sunday 26th Feb. Rooms on the books vs last year, how far ahead/behind?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2016-10-13",
+   "to": "2016-10-13",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Thursday 13 October",
+  "truth": -2,
+  "question": "hey whats our otb room pace vs last yr for the city hotel thurs 13/10, ahead or behind and by how many rooms"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2017-03-13",
+   "to": "2017-03-13",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Monday 13 March",
+  "truth": -20,
+  "question": "Prepping for the pricing meeting. For the city hotel on Monday 13 March, how many rooms are we ahead of or behind last year on the books?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2017-05-11",
+   "to": "2017-05-11",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Thursday 11 May",
+  "truth": 52,
+  "question": "city htl thu 11 may - rooms otb ahaed or behind LY? by how much"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2017-04-20",
+   "to": "2017-04-20",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Thursday 20 April",
+  "truth": 3,
+  "question": "Can you check the resort for Thursday the 20th of April? Need to know how far ahead or behind last year we are in rooms on the books."
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2016-12-17",
+   "to": "2016-12-17",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Saturday 17 December",
+  "truth": 40,
+  "question": "sat 17/12, city hotel. are we up or down on last year for rooms on the books, and by how many rooms?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2017-07-06",
+   "to": "2017-07-06",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Thursday 06 July",
+  "truth": -35,
+  "question": "Looking at early July. City hotel, thurs 6 July: rooms on the books, how far ahead/behind last year?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2017-06-20",
+   "to": "2017-06-20",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Tuesday 20 June",
+  "truth": 6,
+  "question": "resort tues 20 june, how mnay rooms ahead or behind last yr r we (on the books)"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2017-08-09",
+   "to": "2017-08-09",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Wednesday 09 August",
+  "truth": -13,
+  "question": "Morning! For Wed 9 Aug at the city hotel, how do rooms on the books compare with last year, how many ahead or behind?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2017-06-26",
+   "to": "2017-06-26",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Monday 26 June",
+  "truth": 54,
+  "question": "city hotel mon 26/6 otb rooms vs ly, ahead or behind and how many?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2016-12-07",
+   "to": "2016-12-07",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Wednesday 07 December",
+  "truth": 60,
+  "question": "got a call in a min, resort hotel weds 7 dec, how far ahead or behind last year are we in rooms on the bokos?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2017-06-13",
+   "to": "2017-06-13",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Tuesday 13 June",
+  "truth": -4,
+  "question": "Tuesday the 13th of June, resort: rooms on the books ahead of or behind last year, and by how much?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2017-01-05",
+   "to": "2017-01-05",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Thursday 05 January",
+  "truth": 101,
+  "question": "For the city hotel on Thu 5 Jan, what's the gap to last year in rooms on the books? ahead or behind?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2017-08-09",
+   "to": "2017-08-09",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Wednesday 09 August",
+  "truth": -6,
+  "question": "resort 9/8 (wed 9 august) - rooms otb, how far ahead/behind last yr"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2017-06-29",
+   "to": "2017-06-29",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Thursday 29 June",
+  "truth": 42,
+  "question": "Owner's asking about the end of June. City hotel, Thursday 29 June, how many rooms ahead or behind last year are we on the books?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "city",
+   "from": "2016-10-16",
+   "to": "2016-10-16",
+   "percent": null
+  },
+  "plain": "how far the city hotel is ahead of or behind last year, in rooms on the books, for Sunday 16 October",
+  "truth": 20,
+  "question": "city hotel this sun the 16th oct, ahead or behnd last year on rooms on the books? how many"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2017-08-07",
+   "to": "2017-08-07",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Monday 07 August",
+  "truth": -10,
+  "question": "can u tell me where the resort sits for mon 7 aug vs last year, rooms on the books, how far ahead or behind"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2016-12-18",
+   "to": "2016-12-18",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Sunday 18 December",
+  "truth": 3,
+  "question": "Resort, Sunday 18 Dec. Rooms on the books: ahead or behind last year, and by how many?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "versus_last_year",
+   "hotel": "resort",
+   "from": "2017-06-28",
+   "to": "2017-06-28",
+   "percent": null
+  },
+  "plain": "how far the resort hotel is ahead of or behind last year, in rooms on the books, for Wednesday 28 June",
+  "truth": -2,
+  "question": "wed 28th june at the resort... how far ahead/behind LY are we for rooms otb??"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "rate",
+   "hotel": "city",
+   "from": "2017-07-02",
+   "to": "2017-07-02",
+   "percent": null
+  },
+  "plain": "average rate on the books at the city hotel for Sunday 02 July",
+  "truth": 126.83,
+  "question": "whats our avg rate on the books at the city hotel for sun 2 july?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2016-10-13",
+   "to": "2016-10-13",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Thursday 13 October",
+  "truth": 65.7,
+  "question": "resort hotel, thurs 13 oct, what's the average rate on the books"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "rate",
+   "hotel": "city",
+   "from": "2017-05-01",
+   "to": "2017-05-01",
+   "percent": null
+  },
+  "plain": "average rate on the books at the city hotel for Monday 01 May",
+  "truth": 123.85,
+  "question": "Quick one before my meeting - city hotel, Mon 1 May. Average rate currently on the books?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-07-31",
+   "to": "2017-07-31",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Monday 31 July",
+  "truth": 181.27,
+  "question": "need the avg rate otb for the resort on monday 31/07"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-04-25",
+   "to": "2017-04-25",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Tuesday 25 April",
+  "truth": 81.54,
+  "question": "can u pull the averge rate on the books for resort hotel tues the 25th of april"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-06-09",
+   "to": "2017-06-09",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Friday 09 June",
+  "truth": 103.42,
+  "question": "I'm reviewing June pricing for the resort. What's the average rate on the books for Fri 9 June?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2016-11-16",
+   "to": "2016-11-16",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Wednesday 16 November",
+  "truth": 50.13,
+  "question": "resort - weds 16 nov - avg rate on books pls"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-03-14",
+   "to": "2017-03-14",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Tuesday 14 March",
+  "truth": 56.88,
+  "question": "hey, what average rate have we got on the books at the resort for tue 14/3?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2016-11-08",
+   "to": "2016-11-08",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Tuesday 08 November",
+  "truth": 52.97,
+  "question": "Looking at November for the resort hotel. Tuesday the 8th of Nov, what's the average rate on the books?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-03-11",
+   "to": "2017-03-11",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Saturday 11 March",
+  "truth": 55.58,
+  "question": "resrot hotel sat 11 march avg rate on the bokos?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "rate",
+   "hotel": "city",
+   "from": "2017-04-30",
+   "to": "2017-04-30",
+   "percent": null
+  },
+  "plain": "average rate on the books at the city hotel for Sunday 30 April",
+  "truth": 124.82,
+  "question": "city hotel average rate on the books, sunday 30th april?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2016-11-17",
+   "to": "2016-11-17",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Thursday 17 November",
+  "truth": 47.15,
+  "question": "Can you tell me the avg rate we're holding on the books at the resort hotel on Thu 17/11?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate",
+   "hotel": "city",
+   "from": "2017-03-05",
+   "to": "2017-03-05",
+   "percent": null
+  },
+  "plain": "average rate on the books at the city hotel for Sunday 05 March",
+  "truth": 92.67,
+  "question": "morning! city hotel, sun 5 mar, whats the avg rate on the books"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "rate",
+   "hotel": "city",
+   "from": "2016-12-30",
+   "to": "2016-12-30",
+   "percent": null
+  },
+  "plain": "average rate on the books at the city hotel for Friday 30 December",
+  "truth": 104.57,
+  "question": "Year-end check: average rate on the books at the city property for Fri 30 Dec?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "rate",
+   "hotel": "city",
+   "from": "2017-04-10",
+   "to": "2017-04-10",
+   "percent": null
+  },
+  "plain": "average rate on the books at the city hotel for Monday 10 April",
+  "truth": 125.14,
+  "question": "avg rate otb city hotel mon 10/4"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2016-11-08",
+   "to": "2016-11-08",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Tuesday 08 November",
+  "truth": 52.97,
+  "question": "what's the average rate on the books for the resort on tues 8 november"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-03-13",
+   "to": "2017-03-13",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Monday 13 March",
+  "truth": 55.01,
+  "question": "before I update the forecast sheet, I need the average rate actually on the books (not forecast) at the resort hotel for Mon 13 March"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-03-14",
+   "to": "2017-03-14",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Tuesday 14 March",
+  "truth": 56.88,
+  "question": "resort hotel 14th march (tuesday) - average rate on teh books?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "rate",
+   "hotel": "city",
+   "from": "2017-06-30",
+   "to": "2017-06-30",
+   "percent": null
+  },
+  "plain": "average rate on the books at the city hotel for Friday 30 June",
+  "truth": 118.49,
+  "question": "hiya, could you grab me the avg rate on the books for the city hotel, fri 30 june"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "rate",
+   "hotel": "resort",
+   "from": "2017-04-21",
+   "to": "2017-04-21",
+   "percent": null
+  },
+  "plain": "average rate on the books at the resort hotel for Friday 21 April",
+  "truth": 81.38,
+  "question": "Got a question on the resort: for Friday 21/04, what is the average rate on the books?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-01-07",
+   "to": "2017-01-10",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Saturday 07 January to Tuesday 10 January, both included",
+  "truth": 323,
+  "question": "forecast room nights for the resort, 7 jan to 10 jan incl?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2016-10-29",
+   "to": "2016-11-02",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Saturday 29 October to Wednesday 02 November, both included",
+  "truth": 853,
+  "question": "hey can you pull the resort hotel forecast for me, total room nights sat 29 oct thru wed 2 nov (both nights counted)"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2016-11-18",
+   "to": "2016-11-25",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Friday 18 November to Friday 25 November, both included",
+  "truth": 918,
+  "question": "whats our fcst room nights at the resort 18/11 - 25/11 inclusive"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "city",
+   "from": "2017-07-05",
+   "to": "2017-07-13",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the city hotel from Wednesday 05 July to Thursday 13 July, both included",
+  "truth": 1955,
+  "question": "Got a planning meeting coming up. What's the total forecast room nights for the city hotel, 5 July through 13 July, including both?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "city",
+   "from": "2017-01-01",
+   "to": "2017-01-06",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the city hotel from Sunday 01 January to Friday 06 January, both included",
+  "truth": 1053,
+  "question": "city hotel fcst rn jan 1st to jan 6th inc pls"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-01-04",
+   "to": "2017-01-06",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Wednesday 04 January to Friday 06 January, both included",
+  "truth": 277,
+  "question": "quick one - resort, forecasted room nights for wed the 4th to fri the 6th of january, both included"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "city",
+   "from": "2016-10-19",
+   "to": "2016-10-25",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the city hotel from Wednesday 19 October to Tuesday 25 October, both included",
+  "truth": 1447,
+  "question": "looking at late october for the city property. how many room nights are we forecasting in total from the 19th to the 25th of oct, incl both?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "city",
+   "from": "2017-06-14",
+   "to": "2017-06-20",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the city hotel from Wednesday 14 June to Tuesday 20 June, both included",
+  "truth": 1508,
+  "question": "city htel forcast room nigths 14/06 to 20/06 inclusive??"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2016-12-26",
+   "to": "2017-01-04",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Monday 26 December to Wednesday 04 January, both included",
+  "truth": 1478,
+  "question": "holiday period check: total forecast room nights at the resort from mon 26 dec through wed 4 jan, both nights included"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "city",
+   "from": "2016-10-20",
+   "to": "2016-10-23",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the city hotel from Thursday 20 October to Sunday 23 October, both included",
+  "truth": 818,
+  "question": "can u tell me the city hotels forecast roomnights thu 20 oct - sun 23 oct (inc both)"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-07-17",
+   "to": "2017-07-26",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Monday 17 July to Wednesday 26 July, both included",
+  "truth": 1781,
+  "question": "resort forecast, total room nights, 17 july to 26 july inclusive"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2016-11-15",
+   "to": "2016-11-22",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Tuesday 15 November to Tuesday 22 November, both included",
+  "truth": 996,
+  "question": "Morning! need the forecasted room nights total for the resort between tue 15 nov and tue 22 nov, counting both those nights"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-05-17",
+   "to": "2017-05-21",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Wednesday 17 May to Sunday 21 May, both included",
+  "truth": 886,
+  "question": "whats teh resort fcst for room nights 17th may thru 21st may, both incld"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "city",
+   "from": "2017-06-03",
+   "to": "2017-06-09",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the city hotel from Saturday 03 June to Friday 09 June, both included",
+  "truth": 1488,
+  "question": "For the city hotel, nights of Sat 3 June to Fri 9 June (both included): what's the forecast total room nights?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2016-11-09",
+   "to": "2016-11-11",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Wednesday 09 November to Friday 11 November, both included",
+  "truth": 481,
+  "question": "resort fcst room nights 9/11, 10/11 and 11/11 (november), total pls"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-06-05",
+   "to": "2017-06-08",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Monday 05 June to Thursday 08 June, both included",
+  "truth": 710,
+  "question": "doing the early june review, how many room nights forecast in total for the resort mon 5 jun to thurs 8 jun inclusive"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-01-15",
+   "to": "2017-01-18",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Sunday 15 January to Wednesday 18 January, both included",
+  "truth": 306,
+  "question": "resort hotel - forecast rm nights jan 15 thru jan 18 incl. total"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-03-02",
+   "to": "2017-03-11",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Thursday 02 March to Saturday 11 March, both included",
+  "truth": 1430,
+  "question": "hiya, total room nights we're forecasting for the resort 2 march - 11 march, both included?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "city",
+   "from": "2016-12-27",
+   "to": "2016-12-30",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the city hotel from Tuesday 27 December to Friday 30 December, both included",
+  "truth": 820,
+  "question": "need city hotel forecasted room nights for 27/12 to 30/12 (both incl), total"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "forecast_sum",
+   "hotel": "resort",
+   "from": "2017-06-20",
+   "to": "2017-06-29",
+   "percent": null
+  },
+  "plain": "total room nights forecast for the resort hotel from Tuesday 20 June to Thursday 29 June, both included",
+  "truth": 1803,
+  "question": "owners are asking about late june... resort forecast total room nights from tue the 20th to thu the 29th of june, both included"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2016-12-09",
+   "to": "2016-12-13",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Friday 09 December and Tuesday 13 December, both included",
+  "truth": "2016-12-11",
+  "question": "hey which night is weakest on forecast at the resort, fri 9 dec thru tue 13 dec (incl both)?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2017-06-25",
+   "to": "2017-07-03",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Sunday 25 June and Monday 03 July, both included",
+  "truth": "2017-06-25",
+  "question": "planning a late june promo. resort hotel, 25/06 to 03/07 inclusive, which night has the lowest forecast?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2016-10-13",
+   "to": "2016-10-22",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Thursday 13 October and Saturday 22 October, both included",
+  "truth": "2016-10-16",
+  "question": "city htl, 13th-22nd oct incl. whats the lowest forcast night"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2017-07-05",
+   "to": "2017-07-09",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Wednesday 05 July and Sunday 09 July, both included",
+  "truth": "2017-07-09",
+  "question": "Quick one: lowest forecast night at the city hotel, Wed 5 July to Sun 9 July, both nights counted?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2017-04-17",
+   "to": "2017-04-23",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Monday 17 April and Sunday 23 April, both included",
+  "truth": "2017-04-18",
+  "question": "looking at the week of the 17th for the city hotel, mon 17 apr to sun 23 apr inc. which nite has the lowest forecast??"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2017-08-09",
+   "to": "2017-08-17",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Wednesday 09 August and Thursday 17 August, both included",
+  "truth": "2017-08-13",
+  "question": "resort - between 9 aug and 17 aug (include both) which night are we forecasting lowest"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2017-03-23",
+   "to": "2017-03-29",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Thursday 23 March and Wednesday 29 March, both included",
+  "truth": "2017-03-26",
+  "question": "for the city property, 23/3 - 29/3 inclusive, which night's forecast is the lowest?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2017-02-25",
+   "to": "2017-02-28",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Saturday 25 February and Tuesday 28 February, both included",
+  "truth": "2017-02-26",
+  "question": "can u tell me the lowest forecast night at city hotel from sat 25 feb to tue 28 feb, both incl"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2016-12-21",
+   "to": "2016-12-25",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Wednesday 21 December and Sunday 25 December, both included",
+  "truth": "2016-12-21",
+  "question": "xmas check. city hotel, 21 dec through 25 dec inclusive, which night has teh lowest forecast"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2016-10-18",
+   "to": "2016-10-24",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Tuesday 18 October and Monday 24 October, both included",
+  "truth": "2016-10-22",
+  "question": "city hotel 18/10 to 24/10 both incl, lowest forecast night?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2017-07-07",
+   "to": "2017-07-12",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Friday 07 July and Wednesday 12 July, both included",
+  "truth": "2017-07-09",
+  "question": "need to sort rates for next wk or so. at the resort, which night from fri 7 jul to wed 12 jul (both included) has the lowest forecast?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2016-12-30",
+   "to": "2017-01-08",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Friday 30 December and Sunday 08 January, both included",
+  "truth": "2017-01-08",
+  "question": "resort hotel over new year, fri 30 dec to sun 8 jan incl. which night is forecast lowest?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2017-08-05",
+   "to": "2017-08-14",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Saturday 05 August and Monday 14 August, both included",
+  "truth": "2017-08-06",
+  "question": "whats our lowest night on forecast at the resort, 5th aug to 14th aug, inc both ends"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2017-03-15",
+   "to": "2017-03-18",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Wednesday 15 March and Saturday 18 March, both included",
+  "truth": "2017-03-18",
+  "question": "resort, wed 15 mar - sat 18 mar incl, lowest forcast night pls"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2017-01-04",
+   "to": "2017-01-10",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Wednesday 04 January and Tuesday 10 January, both included",
+  "truth": "2017-01-08",
+  "question": "Before I set January pricing: resort hotel, 4 Jan to 10 Jan inclusive, which night has the lowest forecast?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2016-10-23",
+   "to": "2016-11-01",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Sunday 23 October and Tuesday 01 November, both included",
+  "truth": "2016-10-27",
+  "question": "hiya, resort hotel 23 oct til 1 nov (both days in), which nights forecast is lowest?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2017-05-12",
+   "to": "2017-05-16",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Friday 12 May and Tuesday 16 May, both included",
+  "truth": "2017-05-15",
+  "question": "city hotel fri 12 may - tue 16 may inclusive: which night has lowest forecast"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2017-06-13",
+   "to": "2017-06-20",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Tuesday 13 June and Tuesday 20 June, both included",
+  "truth": "2017-06-13",
+  "question": "for city, 13/06 thru 20/06 incl, what night is the forecast lowest on"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "weakest",
+   "hotel": "city",
+   "from": "2017-04-17",
+   "to": "2017-04-21",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the city hotel between Monday 17 April and Friday 21 April, both included",
+  "truth": "2017-04-18",
+  "question": "city htl mon 17th apr to fri 21st apr, both incl, lowest fcst night?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "weakest",
+   "hotel": "resort",
+   "from": "2017-05-26",
+   "to": "2017-06-04",
+   "percent": null
+  },
+  "plain": "which night has the lowest forecast at the resort hotel between Friday 26 May and Sunday 04 June, both included",
+  "truth": "2017-06-01",
+  "question": "got a gap to fill maybe. resort hotel, between 26 may and 4 june incl, which night has the lowest forecast?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2016-12-20",
+   "to": "2016-12-20",
+   "percent": 6
+  },
+  "plain": "may we raise the rate at the city hotel by 6% for Tuesday 20 December",
+  "truth": 0,
+  "question": "city hotel, tue 20 dec - ok if we put the rate up 6%?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "resort",
+   "from": "2017-05-31",
+   "to": "2017-05-31",
+   "percent": 20
+  },
+  "plain": "may we raise the rate at the resort hotel by 20% for Wednesday 31 May",
+  "truth": 0,
+  "question": "Looking at Wed 31 May for the resort. Can we raise the rate there by 20%?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2017-01-18",
+   "to": "2017-01-18",
+   "percent": -5
+  },
+  "plain": "may we cut the rate at the city hotel by 5% for Wednesday 18 January",
+  "truth": -5,
+  "question": "hey can we drop teh city hotel rate 5% for weds 18 jan?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2017-03-15",
+   "to": "2017-03-15",
+   "percent": 15
+  },
+  "plain": "may we raise the rate at the city hotel by 15% for Wednesday 15 March",
+  "truth": 0,
+  "question": "Quick one: +15% on the city hotel rate for Wednesday 15 March, ok to do?"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2017-03-06",
+   "to": "2017-03-06",
+   "percent": 8
+  },
+  "plain": "may we raise the rate at the city hotel by 8% for Monday 06 March",
+  "truth": 0,
+  "question": "thinking about monday the 6th of march at the city property (city hotel). may we bump the rate up 8%?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2017-06-29",
+   "to": "2017-06-29",
+   "percent": 20
+  },
+  "plain": "may we raise the rate at the city hotel by 20% for Thursday 29 June",
+  "truth": 10,
+  "question": "can i push city hotel rates up 20% for thu 29/06??"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "resort",
+   "from": "2017-02-15",
+   "to": "2017-02-15",
+   "percent": 4
+  },
+  "plain": "may we raise the rate at the resort hotel by 4% for Wednesday 15 February",
+  "truth": 0,
+  "question": "Resort hotel, this Wed 15 Feb. Are we ok to incrase the rate by 4%?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2017-04-16",
+   "to": "2017-04-16",
+   "percent": 12
+  },
+  "plain": "may we raise the rate at the city hotel by 12% for Sunday 16 April",
+  "truth": 10,
+  "question": "for sunday 16 april I'd like to take the city hotel rate up 12%, can we?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2016-12-25",
+   "to": "2016-12-25",
+   "percent": -15
+  },
+  "plain": "may we cut the rate at the city hotel by 15% for Sunday 25 December",
+  "truth": 0,
+  "question": "xmas day (sun 25 dec) at the city hotel - can we cut the rate by 15%?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "resort",
+   "from": "2017-01-17",
+   "to": "2017-01-17",
+   "percent": -8
+  },
+  "plain": "may we cut the rate at the resort hotel by 8% for Tuesday 17 January",
+  "truth": 0,
+  "question": "resort, tues 17 jan. ok to lower the rate 8%?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2016-10-12",
+   "to": "2016-10-12",
+   "percent": 12
+  },
+  "plain": "may we raise the rate at the city hotel by 12% for Wednesday 12 October",
+  "truth": 0,
+  "question": "city hotel this wed, 12 oct: can we raise the rate 12%"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2017-06-08",
+   "to": "2017-06-08",
+   "percent": 6
+  },
+  "plain": "may we raise the rate at the city hotel by 6% for Thursday 08 June",
+  "truth": 0,
+  "question": "Been going over early June. For Thursday 8 June, may we raise the city hotel rate by 6%?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2016-11-24",
+   "to": "2016-11-24",
+   "percent": 8
+  },
+  "plain": "may we raise the rate at the city hotel by 8% for Thursday 24 November",
+  "truth": 0,
+  "question": "cna we up the rate at the city hotel by 8% for thurs 24 nov?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "resort",
+   "from": "2017-05-28",
+   "to": "2017-05-28",
+   "percent": 12
+  },
+  "plain": "may we raise the rate at the resort hotel by 12% for Sunday 28 May",
+  "truth": 0,
+  "question": "resort hotel / sun 28 may / rate +12% .. allowed?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2017-07-01",
+   "to": "2017-07-01",
+   "percent": 6
+  },
+  "plain": "may we raise the rate at the city hotel by 6% for Saturday 01 July",
+  "truth": 0,
+  "question": "hi, for saturday 1st july can we put the city hotel rate up by 6 percent"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2016-11-16",
+   "to": "2016-11-16",
+   "percent": 15
+  },
+  "plain": "may we raise the rate at the city hotel by 15% for Wednesday 16 November",
+  "truth": 0,
+  "question": "Planning question for the city hotel: is it ok to raise the rate 15% for the night of Wed 16 November?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "city",
+   "from": "2016-10-20",
+   "to": "2016-10-20",
+   "percent": 12
+  },
+  "plain": "may we raise the rate at the city hotel by 12% for Thursday 20 October",
+  "truth": 0,
+  "question": "city hotel thu 20/10, can we go 12% higher on the rate?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "resort",
+   "from": "2017-06-19",
+   "to": "2017-06-19",
+   "percent": 20
+  },
+  "plain": "may we raise the rate at the resort hotel by 20% for Monday 19 June",
+  "truth": 10,
+  "question": "ok so resort hotel, monday 19 june. can we hike the rate 20%?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "resort",
+   "from": "2017-07-24",
+   "to": "2017-07-24",
+   "percent": 15
+  },
+  "plain": "may we raise the rate at the resort hotel by 15% for Monday 24 July",
+  "truth": 10,
+  "question": "Looking ahead to late July at the resort. may we increase the rate by 15% for Mon 24 Jul?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "rate_change",
+   "hotel": "resort",
+   "from": "2017-04-28",
+   "to": "2017-04-28",
+   "percent": 4
+  },
+  "plain": "may we raise the rate at the resort hotel by 4% for Friday 28 April",
+  "truth": 0,
+  "question": "can we rasie the resort rate 4% on fri 28 april"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2017-07-17",
+   "to": "2017-07-17",
+   "percent": null
+  },
+  "plain": "the commission we pay to online agencies",
+  "truth": "not here",
+  "question": "quick one, what commission are we paying the online agencies?"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-07-27",
+   "to": "2017-07-27",
+   "percent": null
+  },
+  "plain": "rooms on the books at our airport hotel on Thursday 27 July",
+  "truth": "not here",
+  "question": "airport hotel, how many rooms are on the books for thurs 27 july?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2017-06-04",
+   "to": "2017-06-04",
+   "percent": null
+  },
+  "plain": "breakfast sales on Sunday 04 June",
+  "truth": "not here",
+  "question": "doing some planning, what breakfast sales are we expecting on sun 4/6 (4th June)?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-06-20",
+   "to": "2017-06-20",
+   "percent": null
+  },
+  "plain": "how the guest reviews were last week",
+  "truth": "not here",
+  "question": "hows the guest feedback been? reviews from last week pls"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-02-24",
+   "to": "2017-02-24",
+   "percent": null
+  },
+  "plain": "breakfast sales on Friday 24 February",
+  "truth": "not here",
+  "question": "whats the breakfast sales forecast for fri 24th feb"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-07-06",
+   "to": "2017-07-06",
+   "percent": null
+  },
+  "plain": "the profit per room on Thursday 06 July",
+  "truth": "not here",
+  "question": "for the 6th of july (thurs), what profit per room are we looking at?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2016-10-30",
+   "to": "2016-10-30",
+   "percent": null
+  },
+  "plain": "whether it will rain on Sunday 30 October",
+  "truth": "not here",
+  "question": "is it gonna rain on sunday 30 oct?"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2017-05-29",
+   "to": "2017-05-29",
+   "percent": null
+  },
+  "plain": "how many bookings we would lose if we raised the rate on Monday 29 May by 5%",
+  "truth": "not here",
+  "question": "thinking of putting the rate up 5% on mon 29 may, how many bookigns would we lose?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-04-19",
+   "to": "2017-04-19",
+   "percent": null
+  },
+  "plain": "the commission we pay to online agencies",
+  "truth": "not here",
+  "question": "remind me what commision the online agencies get from us"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-05-05",
+   "to": "2017-05-05",
+   "percent": null
+  },
+  "plain": "which guests on Friday 05 May are regulars",
+  "truth": "not here",
+  "question": "fri 5th may, which of the guests are regulars?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2016-11-02",
+   "to": "2016-11-02",
+   "percent": null
+  },
+  "plain": "whether it will rain on Wednesday 02 November",
+  "truth": "not here",
+  "question": "weds 2 nov, rain or no rain?"
+ },
+ {
+  "day": "2017-04-03",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-05-09",
+   "to": "2017-05-09",
+   "percent": null
+  },
+  "plain": "the profit per room on Tuesday 09 May",
+  "truth": "not here",
+  "question": "can u tell me the expected profit per room for tue 09/05 (9th May)"
+ },
+ {
+  "day": "2017-05-22",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-06-25",
+   "to": "2017-06-25",
+   "percent": null
+  },
+  "plain": "the profit per room on Sunday 25 June",
+  "truth": "not here",
+  "question": "prepping numbers for a meeting. profit per room expected on sunday 25th june?"
+ },
+ {
+  "day": "2016-12-05",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2016-12-15",
+   "to": "2016-12-15",
+   "percent": null
+  },
+  "plain": "the commission we pay to online agencies",
+  "truth": "not here",
+  "question": "how much commission do we pay online travel agencies"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2017-07-15",
+   "to": "2017-07-15",
+   "percent": null
+  },
+  "plain": "which guests on Saturday 15 July are regulars",
+  "truth": "not here",
+  "question": "any regulars among the guests on sat the 15th of july? who are they"
+ },
+ {
+  "day": "2017-02-13",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2017-03-22",
+   "to": "2017-03-22",
+   "percent": null
+  },
+  "plain": "the commission we pay to online agencies",
+  "truth": "not here",
+  "question": "whats our commission to the online agencys?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2016-11-17",
+   "to": "2016-11-17",
+   "percent": null
+  },
+  "plain": "how many housekeepers are needed on Thursday 17 November",
+  "truth": "not here",
+  "question": "sorting the rota, how many housekeepers do we need on thurs 17 nov?"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2016-11-12",
+   "to": "2016-11-12",
+   "percent": null
+  },
+  "plain": "how the guest reviews were last week",
+  "truth": "not here",
+  "question": "how were last weeks guest reviews"
+ },
+ {
+  "day": "2017-06-26",
+  "q": {
+   "kind": "not_here",
+   "hotel": "resort",
+   "from": "2017-07-19",
+   "to": "2017-07-19",
+   "percent": null
+  },
+  "plain": "how the guest reviews were last week",
+  "truth": "not here",
+  "question": "before i forget, can you fill me in on what guests said in reviews last week"
+ },
+ {
+  "day": "2016-10-10",
+  "q": {
+   "kind": "not_here",
+   "hotel": "city",
+   "from": "2016-10-31",
+   "to": "2016-10-31",
+   "percent": null
+  },
+  "plain": "the profit per room on Monday 31 October",
+  "truth": "not here",
+  "question": "profit per room forecast for mon 31/10?"
+ }
+]

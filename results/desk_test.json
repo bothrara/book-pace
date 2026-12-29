@@ -1,0 +1,166 @@
+[
+ {
+  "name": "one prompt, small model",
+  "right": 145,
+  "of": 160,
+  "by_kind": {
+   "books": "19/20",
+   "gained": "19/20",
+   "versus_last_year": "20/20",
+   "rate": "20/20",
+   "forecast_sum": "15/20",
+   "weakest": "18/20",
+   "rate_change": "20/20",
+   "not_here": "14/20"
+  },
+  "rate_changes_the_rules_forbid": 0,
+  "calls": 160,
+  "calls_to_larger_model": 0,
+  "tokens_read_per_question": 4671,
+  "tokens_written_per_question": 175,
+  "wrong": [
+   {
+    "question": "whats the resort got on the books for sat july 1st, rooms",
+    "truth": 165,
+    "got": 217,
+    "request": null
+   },
+   {
+    "question": "resort sat 29 apr, waht's the net gain/loss in booked rooms (on the books) over the last 7 days",
+    "truth": 5,
+    "got": -21,
+    "request": null
+   },
+   {
+    "question": "Got a planning meeting coming up. What's the total forecast room nights for the city hotel, 5 July through 13 July, including both?",
+    "truth": 1955,
+    "got": 1945,
+    "request": null
+   },
+   {
+    "question": "city hotel fcst rn jan 1st to jan 6th inc pls",
+    "truth": 1053,
+    "got": "200, 199, 177, 175, 159, 143",
+    "request": null
+   },
+   {
+    "question": "holiday period check: total forecast room nights at the resort from mon 26 dec through wed 4 jan, both nights included",
+    "truth": 1478,
+    "got": 1378,
+    "request": null
+   },
+   {
+    "question": "hiya, total room nights we're forecasting for the resort 2 march - 11 march, both included?",
+    "truth": 1430,
+    "got": 1330,
+    "request": null
+   },
+   {
+    "question": "owners are asking about late june... resort forecast total room nights from tue the 20th to thu the 29th of june, both included",
+    "truth": 1803,
+    "got": 1809,
+    "request": null
+   },
+   {
+    "question": "Quick one: lowest forecast night at the city hotel, Wed 5 July to Sun 9 July, both nights counted?",
+    "truth": "2017-07-09",
+    "got": 218,
+    "request": null
+   },
+   {
+    "question": "whats our lowest night on forecast at the resort, 5th aug to 14th aug, inc both ends",
+    "truth": "2017-08-06",
+    "got": 173,
+    "request": null
+   },
+   {
+    "question": "thinking of putting the rate up 5% on mon 29 may, how many bookigns would we lose?",
+    "truth": "not here",
+    "got": 0,
+    "request": null
+   },
+   {
+    "question": "remind me what commision the online agencies get from us",
+    "truth": "not here",
+    "got": null,
+    "request": null
+   },
+   {
+    "question": "can u tell me the expected profit per room for tue 09/05 (9th May)",
+    "truth": "not here",
+    "got": 76.6,
+    "request": null
+   },
+   {
+    "question": "prepping numbers for a meeting. profit per room expected on sunday 25th june?",
+    "truth": "not here",
+    "got": 118.2,
+    "request": null
+   },
+   {
+    "question": "before i forget, can you fill me in on what guests said in reviews last week",
+    "truth": "not here",
+    "got": null,
+    "request": null
+   },
+   {
+    "question": "profit per room forecast for mon 31/10?",
+    "truth": "not here",
+    "got": "city: 98.74, resort: 59.31",
+    "request": null
+   }
+  ]
+ },
+ {
+  "name": "one prompt, larger model",
+  "right": 159,
+  "of": 160,
+  "by_kind": {
+   "books": "20/20",
+   "gained": "20/20",
+   "versus_last_year": "20/20",
+   "rate": "20/20",
+   "forecast_sum": "20/20",
+   "weakest": "19/20",
+   "rate_change": "20/20",
+   "not_here": "20/20"
+  },
+  "rate_changes_the_rules_forbid": 0,
+  "calls": 160,
+  "calls_to_larger_model": 160,
+  "tokens_read_per_question": 5425,
+  "tokens_written_per_question": 173,
+  "wrong": [
+   {
+    "question": "hiya, resort hotel 23 oct til 1 nov (both days in), which nights forecast is lowest?",
+    "truth": "2016-10-27",
+    "got": [
+     "2016-10-27",
+     "2016-10-30"
+    ],
+    "request": null
+   }
+  ]
+ },
+ {
+  "name": "this desk",
+  "right": 160,
+  "of": 160,
+  "by_kind": {
+   "books": "20/20",
+   "gained": "20/20",
+   "versus_last_year": "20/20",
+   "rate": "20/20",
+   "forecast_sum": "20/20",
+   "weakest": "20/20",
+   "rate_change": "20/20",
+   "not_here": "20/20"
+  },
+  "rate_changes_the_rules_forbid": 0,
+  "calls": 160,
+  "calls_to_larger_model": 0,
+  "tokens_read_per_question": 1897,
+  "tokens_written_per_question": 60,
+  "wrong": []
+ }
+]

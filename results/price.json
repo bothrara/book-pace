@@ -1,0 +1,75 @@
+{
+ "truth": -1.5,
+ "runs": 200,
+ "planted": {
+  "bookings against rate": {
+   "mean": 0.36,
+   "lowest": 0.27,
+   "highest": 0.45,
+   "truth_inside_95": 0.0,
+   "says_a_10_percent_higher_rate_changes_revenue_by": 0.139
+  },
+  "with month, weekday and lead time": {
+   "mean": 0.28,
+   "lowest": 0.15,
+   "highest": 0.38,
+   "truth_inside_95": 0.0,
+   "says_a_10_percent_higher_rate_changes_revenue_by": 0.13
+  },
+  "weeks of the same night": {
+   "mean": -0.17,
+   "lowest": -0.38,
+   "highest": 0.01,
+   "truth_inside_95": 0.0,
+   "says_a_10_percent_higher_rate_changes_revenue_by": 0.082
+  },
+  "experiment": {
+   "mean": -1.5,
+   "lowest": -1.76,
+   "highest": -1.21,
+   "truth_inside_95": 0.98,
+   "says_a_10_percent_higher_rate_changes_revenue_by": -0.046
+  }
+ },
+ "truth_for_revenue": -0.047,
+ "experiment_error_by_size": {
+  "30 nights, 5% steps": 1.14,
+  "30 nights, 10% steps": 0.58,
+  "90 nights, 5% steps": 0.68,
+  "90 nights, 10% steps": 0.33,
+  "180 nights, 5% steps": 0.48,
+  "180 nights, 10% steps": 0.24,
+  "365 nights, 5% steps": 0.35,
+  "365 nights, 10% steps": 0.17
+ },
+ "real": {
+  "city": {
+   "bookings against rate": [
+    -0.14,
+    0.11
+   ],
+   "with month, weekday and lead time": [
+    -0.36,
+    0.17
+   ],
+   "weeks of the same night": [
+    -0.46,
+    0.2
+   ]
+  },
+  "resort": {
+   "bookings against rate": [
+    -0.22,
+    0.05
+   ],
+   "with month, weekday and lead time": [
+    -0.31,
+    0.14
+   ],
+   "weeks of the same night": [
+    -0.24,
+    0.19
+   ]
+  }
+ }
+}

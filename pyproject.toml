@@ -1,0 +1,15 @@
+[project]
+name = "book-pace"
+version = "0.1.0"
+description = "Hotel demand forecast, a fair test of price effects, and an assistant whose numbers and rate limits come from code"
+requires-python = ">=3.11"
+dependencies = ["pandas", "numpy", "scikit-learn"]
+[project.optional-dependencies]
+dev = ["pytest"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["pace"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
